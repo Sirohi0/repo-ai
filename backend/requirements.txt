@@ -1,0 +1,49 @@
+# ──────────────────────────────────────────────
+# Repo AI — Backend Dependencies
+# ──────────────────────────────────────────────
+
+# Web Framework
+fastapi==0.115.0
+uvicorn[standard]==0.29.0
+
+# Environment & Config
+python-dotenv==1.0.1
+pydantic==2.10.0
+pydantic-settings==2.6.0
+
+# Git & File Handling
+gitpython==3.1.43
+python-multipart==0.0.9          # For zip upload support
+aiofiles==23.2.1                 # Async file reading
+
+# Parsing
+tree-sitter==0.20.4             # AST parsing (multi-language)
+
+# Embeddings
+sentence-transformers==2.7.0     # Local free embeddings
+torch==2.6.0                     # Required by sentence-transformers
+
+# Vector Database
+chromadb==0.5.0                  # Local vector DB
+
+# LLM Providers (use whichever you prefer)
+openai==1.30.1                   # OpenAI / compatible APIs
+anthropic==0.26.0                # Claude API
+
+# Async Job Queue
+celery==5.4.0                    # Background task queue
+redis==5.0.4                     # Celery broker
+
+# API Utilities
+httpx==0.27.0                    # Async HTTP client
+python-jose[cryptography]==3.3.0 # JWT for auth
+
+# Testing
+pytest==8.2.0
+pytest-asyncio==0.23.6
+httpx==0.27.0                    # Also used for test client
+
+# Logging & Utils
+loguru==0.7.2                    # Better logging than stdlib
+tqdm==4.66.4                     # Progress bars
+pandas==2.2.3                    # For dataset handling

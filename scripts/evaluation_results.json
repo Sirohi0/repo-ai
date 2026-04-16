@@ -1,0 +1,16 @@
+{
+  "eval_samples": 300,
+  "baseline": {
+    "cosine_similarity": 0.6207,
+    "precision@1": 0.6,
+    "precision@3": 0.77,
+    "precision@5": 0.81
+  },
+  "finetuned": {
+    "cosine_similarity": 0.9956,
+    "precision@1": 0.34,
+    "precision@3": 0.45,
+    "precision@5": 0.47
+  },
+  "improvement_pct": 60.41
+}
